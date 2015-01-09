@@ -4,8 +4,8 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import de.saring.util.data.IdObject;
 import javafx.beans.property.SimpleObjectProperty;
+import javafx.beans.property.SimpleStringProperty;
 import javafx.fxml.FXML;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
@@ -13,12 +13,12 @@ import javafx.scene.control.TableView;
 import javax.inject.Inject;
 import javax.inject.Singleton;
 
-import de.saring.sportstracker.core.STException;
 import de.saring.sportstracker.data.Note;
 import de.saring.sportstracker.gui.STContext;
 import de.saring.sportstracker.gui.STController;
 import de.saring.sportstracker.gui.STDocument;
 import de.saring.util.StringUtils;
+import de.saring.util.data.IdObject;
 import de.saring.util.gui.javafx.LocalDateCellFactory;
 
 /**
@@ -72,12 +72,6 @@ public class NoteListViewController extends AbstractListViewController<Note> {
     }
 
     @Override
-    public void print() throws STException {
-        // TODO
-        throw new UnsupportedOperationException();
-    }
-
-    @Override
     protected String getFxmlFilename() {
         return "/fxml/views/NoteListView.fxml";
     }
@@ -93,7 +87,7 @@ public class NoteListViewController extends AbstractListViewController<Note> {
         // setup factories for providing cell values
         tcDate.setCellValueFactory(cellData -> new SimpleObjectProperty<>( //
                 cellData.getValue().getDateTime().toLocalDate()));
-        tcText.setCellValueFactory(cellData -> new SimpleObjectProperty<>( //
+        tcText.setCellValueFactory(cellData -> new SimpleStringProperty( //
                 StringUtils.getFirstLineOfText(cellData.getValue().getText())));
 
         // setup factories for displaying cells
