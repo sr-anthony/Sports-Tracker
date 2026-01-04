@@ -23,7 +23,7 @@ with the integrated ExerciseViewer application.
 
 * SportsTracker website: https://www.saring.de/sportstracker/
 * GitHub project site: https://github.com/ssaring/sportstracker/
-    * provides [release downloads](https://github.com/ssaring/sportstracker/releases), source code management, an [issue tracker](https://github.com/ssaring/sportstracker/issues) and pull request processing
-* Continuous Integration: [![SportsTracker CI](https://github.com/ssaring/sportstracker/actions/workflows/sportstracker-ci.yml/badge.svg?branch=master)](https://github.com/ssaring/sportstracker/actions/workflows/sportstracker-ci.yml)
-* SportsTracker documentation: [README.txt](sportstracker/docs/README.txt)
-* SportsTracker license: [GPL v2](sportstracker/docs/LICENSE.txt)
+    * provides [release downloads](https://github.com/sr-anthony/sports-tracker/releases), source code management, an [issue tracker](https://github.com/sr-anthony/sports-tracker/issues) and pull request processing
+* Continuous Integration: [![SportsTracker CI](https://github.com/sr-anthony/sports-tracker/actions/workflows/sportstracker-ci.yml/badge.svg?branch=master)](https://github.com/sr-anthony/sports-tracker/actions/workflows/sportstracker-ci.yml)
+* SportsTracker documentation: [README.txt](sports-tracker/docs/README.txt)
+* SportsTracker license: [GPL v2](sports-tracker/docs/LICENSE.txt)
